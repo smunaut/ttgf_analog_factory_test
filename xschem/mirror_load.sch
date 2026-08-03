@@ -39,7 +39,7 @@ C {devices/iopin.sym} -560 -280 0 1 {name=p1 lab=iref sim_pinnumber=5}
 C {devices/ipin.sym} -560 -20 0 0 {name=p2 lab=VGND sim_pinnumber=1}
 C {devices/ipin.sym} -560 -160 0 0 {name=p3 lab=VDPWR sim_pinnumber=2}
 C {devices/ipin.sym} -560 -200 0 0 {name=p4 lab=VAPWR sim_pinnumber=3}
-C {gf180mcuD_pr/nfet3_05v0.sym} 140 -80 0 1 {name=M1
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 140 -80 0 1 {name=M1
 L=1.50u
 W=20.0u
 body=VGND
@@ -54,7 +54,7 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_05v0.sym} 240 -80 0 0 {name=M2
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 240 -80 0 0 {name=M2
 L=1.50u
 W=1000u
 body=VGND
@@ -69,7 +69,7 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_05v0.sym} 100 -210 0 0 {name=M3
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 100 -210 0 0 {name=M3
 L=0.60u
 W=20.0u
 body=VGND
@@ -86,7 +86,7 @@ spiceprefix=X
 }
 C {lv2hv.sym} -350 -120 0 0 {name=x1}
 C {devices/ipin.sym} -560 -120 0 0 {name=p7 lab=ena sim_pinnumber=4}
-C {gf180mcuD_pr/nfet3_05v0.sym} -100 -80 0 0 {name=M4
+C {gf180mcu_fd_pr/nfet3_05v0.sym} -100 -80 0 0 {name=M4
 L=0.60u
 W=20.0u
 body=VGND
